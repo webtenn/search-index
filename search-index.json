@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-02T21:35:14.040Z",
+  "lastUpdated": "2026-12-02T21:52:07.755Z",
   "totalItems": 530,
   "useCaseGroups": [
     {
@@ -113,7 +113,12 @@
         "photo": null
       },
       "publisher": null,
-      "useCases": [],
+      "useCases": [
+        "Human Evaluation",
+        "LLM Benchmarking",
+        "Model Evaluation",
+        "Speech Recognition"
+      ],
       "industries": [],
       "eventDateText": null,
       "eventBooth": null,
