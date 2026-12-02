@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-12-01T18:46:18.895Z",
-  "totalItems": 529,
+  "lastUpdated": "2026-12-02T21:35:14.040Z",
+  "totalItems": 530,
   "useCaseGroups": [
     {
       "name": "Frontier Alignment",
@@ -98,6 +98,29 @@
     }
   ],
   "items": [
+    {
+      "id": "6b10591ad10ba517ef5c114d",
+      "collection": "blogs",
+      "resourceType": "Blogs",
+      "title": "MedTerm-90 on Kaggle: 18 systems, recall from 63.7% to 94.4%, run costs from $2.20 to $227.55",
+      "slug": "medterm-90-kaggle-leaderboard",
+      "url": "/blog/medterm-90-kaggle-leaderboard",
+      "excerpt": "Appen and Kaggle are publishing MedTerm-90 v1.0.1, which scores general-purpose multimodal models and dedicated speech-to-text systems on one question: is each medical term in the transcript correct?",
+      "thumbnail": "https://cdn.prod.website-files.com/656a6f5ca4824808211181c5/6b106b9f852131ec81769d82_MedTerm-90-hero.png",
+      "publishedDate": "2026-12-02T00:00:00.000Z",
+      "author": {
+        "name": "Appen",
+        "photo": null
+      },
+      "publisher": null,
+      "useCases": [],
+      "industries": [],
+      "eventDateText": null,
+      "eventBooth": null,
+      "eventStatus": null,
+      "eventVenue": null,
+      "eventLocation": null
+    },
     {
       "id": "6ae39538ba9bd86425748dc0",
       "collection": "blogs",
