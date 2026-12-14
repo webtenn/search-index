@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-12-14T16:56:58.313Z",
-  "totalItems": 530,
+  "lastUpdated": "2026-12-14T20:20:42.255Z",
+  "totalItems": 531,
   "useCaseGroups": [
     {
       "name": "Frontier Alignment",
@@ -98,6 +98,31 @@
     }
   ],
   "items": [
+    {
+      "id": "6b2048022922c2d25f03a879",
+      "collection": "blogs",
+      "resourceType": "Blogs",
+      "title": "When Does More Fine-Tuning Data Actually Stop Adding New Paths?",
+      "slug": "fine-tuning-data-saturation-curves",
+      "url": "/blog/fine-tuning-data-saturation-curves",
+      "excerpt": "Learn how field-level saturation curves show where fine-tuning data stops adding new transitions, and how to turn \"more examples\" into a targeted plan.",
+      "thumbnail": "https://cdn.prod.website-files.com/656a6f5ca4824808211181c5/6ab44308290bca7c14d2b4c4_Appen-social-share.png",
+      "publishedDate": "2026-12-14T00:00:00.000Z",
+      "author": null,
+      "publisher": null,
+      "useCases": [
+        "Training Data",
+        "Dataset Creation",
+        "Model Evaluation",
+        "SFT"
+      ],
+      "industries": [],
+      "eventDateText": null,
+      "eventBooth": null,
+      "eventStatus": null,
+      "eventVenue": null,
+      "eventLocation": null
+    },
     {
       "id": "6b10591ad10ba517ef5c114d",
       "collection": "blogs",
